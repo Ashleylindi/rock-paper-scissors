@@ -1,0 +1,137 @@
+body {
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    background: rgba(210, 164, 255, 0.40);
+    color: rgb(238, 140, 233);
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.page {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    box-sizing: border-box;
+    flex: 1;
+}
+
+button {
+    background-color: rgb(238, 140, 233);
+    font-family: "Omori normal", Arial, sans-serif;
+    width: 100px;
+    padding: 10px 30px;
+    border-radius: 5px;
+    border: 5px double white;
+    margin: 5px;
+}
+
+h1 {
+    font-family: "Doto", sans-serif;
+    background-color: white;
+    font-weight: 900;
+    font-size: 50px;
+    border: 7px dotted rgb(212, 24, 187);
+    border-radius: 20px;
+    padding: 15px;
+    text-align: center;
+    word-wrap: break-word;
+}
+
+#winner {
+    font-family: "Doto", sans-serif;
+    background-color: white;
+    font-weight: 900;
+    font-size: 50px;
+    border: 7px dotted rgb(212, 24, 187);
+    border-radius: 20px;
+    padding: 15px;
+    text-align: center;
+    word-wrap: break-word;
+}
+
+#score {
+    font-family: "Omori normal";
+    font-size: 30px;
+    text-align: center;
+}
+
+#result {
+    font-family: "Omori normal";
+    font-size: 20px;
+    text-align: center;
+}
+
+#reset {
+    width: 150px;
+}
+
+footer {
+    color:rgb(238, 140, 233);
+    font-family: "Omori normal";
+    text-align: center;
+    width: 100%;
+    margin-top: auto;
+}
+
+@media (max-width: 800px) {
+    #page {
+        transform: scale(0.85);
+    }
+}
+
+@media (max-width: 650px) {
+    #page {
+        transform: scale(0.7);
+    }
+}
+
+@media (max-width: 500px) {
+    #page {
+        transform: scale(0.6);
+    }
+}
+
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+@media (max-width: 450px) {
+    h1 {
+        font-size: 28px;
+        padding: 10px;
+        border-width: 5px;
+    }
+    
+    #winner {
+        font-size: 28px;
+        padding: 10px;
+        border-width: 5px;
+    }
+    
+    #score {
+        font-size: 20px;
+    }
+    
+    #result {
+        font-size: 16px;
+    }
+    
+    button {
+        width: 80px;
+        padding: 8px 20px;
+        border-width: 3px;
+    }
+    
+    #reset {
+        width: 120px;
+    }
+}
